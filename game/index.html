@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — hold the prism reef</title>
+<meta name="description" content="Lanternfall: a twin-stick arcade game. Fly a lantern-moth, shatter waves of gloom shards, chain combos, and break the Warden.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(120% 120% at 50% 0%, #131c52 0%, #070b1d 62%);
+    display: grid; place-items: center;
+    font-family: system-ui, sans-serif;
+  }
+  #game {
+    display: block; touch-action: none; cursor: crosshair;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(76,201,240,.35), 0 0 44px rgba(255,158,0,.16);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lanternfall: fly the lantern-moth with WASD, aim and fire with the mouse, dash with Shift, and shatter waves of gloom shards"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
